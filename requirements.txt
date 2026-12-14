@@ -1,0 +1,8 @@
+# The inference side only. No Firedrake, no PETSc -- nothing here solves a PDE.
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+scikit-learn>=1.5
+torch>=2.2
+# Notebook kernel, if you are not bringing your own:
+jupyterlab>=4.0

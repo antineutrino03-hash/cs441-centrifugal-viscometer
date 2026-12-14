@@ -1,0 +1,8 @@
+# The run store is distributed as a release asset, not through git (53 MB).
+data/*.npz
+
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+.DS_Store

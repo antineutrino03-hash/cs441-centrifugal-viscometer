@@ -1,0 +1,9 @@
+The dataset distributed with this repository -- `data/manifest.toml` and the
+`rf_store_v1.npz` store attached to the releases -- is licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+You are free to share and adapt the data for any purpose, provided you give
+appropriate credit. Full text: https://creativecommons.org/licenses/by/4.0/
+
+The data are synthetic: they are the output of a numerical simulation, not
+laboratory measurements. See DATA.md for what they do and do not support.
